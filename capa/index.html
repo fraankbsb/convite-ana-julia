@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Capa do convite (imagem da prévia do link)</title>
+<link rel="stylesheet" href="../fonts.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Quicksand:wght@500;600;700&display=block">
+<style>
+  :root{--azul:#e7eff4;--manteiga:#f6f1d6;--rosa:#f8e7eb;--lilas:#eee7f3;--menta:#e5eee4;--pessego:#fbe9de;
+    --azul-forte:#b4cad6;--rosa-forte:#e8b4c0;--lilas-forte:#c9b8d6;--menta-forte:#a7bfa6;--pessego-forte:#efc0a3;--manteiga-forte:#e6dca2;--oliva:#c5c98f;
+    --rosa-texto:#c27d8d;--ink:#4a475c;--blue:#6784a2;--ouro:#ddd2a8;--paper:#fdfbf6}
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1200px;height:630px;overflow:hidden}
+  body{display:grid;grid-template-columns:504px 1fr;font-family:'Quicksand',sans-serif;color:var(--ink);
+    background:radial-gradient(40% 50% at 45% 0,var(--azul) 0,transparent 100%),radial-gradient(36% 46% at 75% 0,var(--manteiga) 0,transparent 100%),radial-gradient(34% 50% at 100% 10%,var(--lilas) 0,transparent 100%),
+      radial-gradient(36% 50% at 45% 100%,var(--menta) 0,transparent 100%),radial-gradient(34% 50% at 75% 100%,var(--pessego) 0,transparent 100%),radial-gradient(34% 50% at 100% 95%,var(--rosa) 0,transparent 100%),var(--paper)}
+  .arte{height:630px;border-right:2px solid var(--ouro);overflow:hidden}
+  .arte img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+  .texto{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 44px}
+  .texto::after{content:'';position:absolute;inset:18px;border:1.5px solid var(--ouro);border-radius:16px;pointer-events:none}
+  .varal{position:absolute;left:12%;right:12%;top:36px;height:16px;--s:28px;--r:6.5px;
+    background:
+      radial-gradient(circle,var(--azul-forte) var(--r),transparent calc(var(--r) + .6px)) 0 50%/calc(var(--s)*7) 100% repeat-x,
+      radial-gradient(circle,var(--lilas-forte) var(--r),transparent calc(var(--r) + .6px)) var(--s) 50%/calc(var(--s)*7) 100% repeat-x,
+      radial-gradient(circle,var(--menta-forte) var(--r),transparent calc(var(--r) + .6px)) calc(var(--s)*2) 50%/calc(var(--s)*7) 100% repeat-x,
+      radial-gradient(circle,var(--manteiga-forte) var(--r),transparent calc(var(--r) + .6px)) calc(var(--s)*3) 50%/calc(var(--s)*7) 100% repeat-x,
+      radial-gradient(circle,var(--pessego-forte) var(--r),transparent calc(var(--r) + .6px)) calc(var(--s)*4) 50%/calc(var(--s)*7) 100% repeat-x,
+      radial-gradient(circle,var(--rosa-forte) var(--r),transparent calc(var(--r) + .6px)) calc(var(--s)*5) 50%/calc(var(--s)*7) 100% repeat-x,
+      radial-gradient(circle,var(--oliva) var(--r),transparent calc(var(--r) + .6px)) calc(var(--s)*6) 50%/calc(var(--s)*7) 100% repeat-x;
+    -webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+  .selo{display:inline-flex;align-items:center;gap:10px;padding:9px 26px;border-radius:999px;background:var(--rosa);border:1.5px solid var(--rosa-forte);
+    font-weight:700;font-size:22px;letter-spacing:.32em;color:var(--rosa-texto);padding-left:calc(26px + .32em)}
+  .convite{font-family:'Cormorant Garamond',serif;font-size:21px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-top:22px}
+  .nome{font-family:'Allura',cursive;font-size:124px;line-height:1;color:var(--blue);margin-top:4px}
+  .idade{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:50px;line-height:1;color:var(--rosa-texto);margin-top:2px}
+  .fatima{font-family:'Allura',cursive;font-size:36px;color:var(--rosa-texto);margin-top:10px}
+  .data{display:flex;align-items:center;gap:14px;margin-top:20px;padding:12px 26px;border-radius:999px;background:#fffdf8;border:1.5px solid var(--manteiga-forte);
+    font-weight:700;font-size:23px;color:var(--ink)}
+  .data i{width:6px;height:6px;border-radius:50%;background:var(--lilas-forte)}
+</style>
+</head>
+<body>
+  <div class="arte"><img src="../assets/fatima-pastorinhos.webp" alt=""></div>
+  <div class="texto">
+    <span class="varal"></span>
+    <span class="selo">♡ CONVITE</span>
+    <p class="convite">Venha celebrar com a gente os</p>
+    <p class="nome">Ana Júlia</p>
+    <p class="idade">5 anos</p>
+    <p class="fatima">sob o manto de Nossa Senhora de Fátima</p>
+    <p class="data">Sábado, 09/01/2027<i></i>15h<i></i>Vivaz, Luziânia</p>
+  </div>
+</body>
+</html>
